@@ -1,0 +1,30 @@
+# secrets / credentials
+.env
+.env.*
+!.env.example
+secrets.env
+*.pem
+*.key
+*.p12
+*.keystore
+.config/
+
+# node / js
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
